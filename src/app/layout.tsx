@@ -3,8 +3,8 @@ import './globals.css';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Lakes Client',
-  description: 'Клиентская сторона системы мониторинга озёр',
+  title: 'Lake',
+  description: 'Карта озёр и водоёмов с подробной информацией о каждом из них',
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

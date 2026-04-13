@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from "next/image";
 import { ProtectedShell } from '@/components/ProtectedShell';
 import { PageHeader } from '@/components/PageHeader';
 import { KpiCard } from '@/components/KpiCard';
@@ -9,31 +10,31 @@ export default function HomePage() {
       <div className="stack">
         <PageHeader
           title="Главная"
-          description="Клиентский интерфейс для просмотра озёр, карты и аналитики по каждому водоёму."
+          description="Сайт для просмотра озёр, карты и аналитики по каждому водоёму."
           action={
             <Link className="btn" href="/water-bodies">
-              Открыть карту озёр
+              Исследовать озёра
             </Link>
           }
         />
 
         <section className="grid cards-3">
           <KpiCard title="Карта водоёмов" value="MapLibre" hint="Выбор озера на карте и через dropdown" />
-          <KpiCard title="Личный кабинет" value="Профиль" hint="Данные пользователя и аватарка" />
+          <KpiCard title="Личный кабинет" value="Профиль" hint="Данные пользователя" />
           <KpiCard title="Дашборд озера" value="Графики" hint="Фильтр по году и параметру" />
         </section>
 
-        <section className="card stack">
-          <h2 className="section-title">Что есть в клиентской версии</h2>
-          <div className="details-grid">
-            <div><strong>Хедер:</strong> адаптивный и общий для всех защищённых страниц.</div>
-            <div><strong>Озёра:</strong> карта со всеми водоёмами из базы данных.</div>
-            <div><strong>Навигация:</strong> переход в карточку водоёма по клику с карты или по кнопке.</div>
-            <div><strong>Графики:</strong> отображение всех записей по параметру за выбранный год.</div>
-            <div><strong>Профиль:</strong> личный кабинет пользователя с аватаркой.</div>
-            <div><strong>Без админ-функций:</strong> нет CRUD-операций над пользователями и водоёмами.</div>
-          </div>
-        </section>
+        <section className="card p-0 overflow-hidden relative group">
+  <Image
+    src="/images/lake-preview.jpeg"
+    alt="Озёра"
+    width={1200}
+    height={600}
+    className="w-full h-[360px] object-cover transition-transform duration-500 group-hover:scale-105"
+  />
+
+  <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+</section>
       </div>
     </ProtectedShell>
   );

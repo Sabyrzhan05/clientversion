@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from "next/image";
 import { usePathname, useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { authStorage } from '@/lib/auth';
@@ -24,13 +25,17 @@ export function Header({ user }: { user: User | null }) {
     <header className="site-header">
       <div className="site-header__inner">
         <Link href="/" className="brand-block" onClick={closeMenu}>
-          <span className="brand-badge">LC</span>
+  
 
-          <div className="brand-copy">
-            <div className="brand-title">Lakes Client</div>
-            <div className="brand-subtitle">Мониторинг озёр и показателей воды</div>
-          </div>
-        </Link>
+  <div className="brand-copy">
+    <div className="brand-title">
+      Lake<span className="brand-dot">.</span>
+    </div>
+    <div className="brand-subtitle">
+      Monitoring & Analytics
+    </div>
+  </div>
+</Link>
 
         <button
           type="button"

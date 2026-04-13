@@ -35,9 +35,8 @@ export default function LoginPage() {
     <div className="auth-page">
       <div className="auth-card stack">
         <div>
-          <div className="eyebrow">Клиентская сторона</div>
-          <h1 className="auth-title">Вход в Lakes Client</h1>
-          <p className="muted">Просматривайте озёра, карту, паспорт водоёма и все доступные измерения.</p>
+          <h1 className="auth-title">Вход в Lake</h1>
+          <p className="muted">Здесь вы можете просматривать озёра, карту, паспорт водоёма и все доступные измерения</p>
         </div>
 
         <form className="stack" onSubmit={handleSubmit}>
@@ -54,12 +53,12 @@ export default function LoginPage() {
           </label>
 
           <label className="field">
-            <span>Пароль</span>
+            <span>Password</span>
             <input
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              placeholder="Введите пароль"
+              placeholder="enter your password"
               autoComplete="current-password"
               required
             />
@@ -73,7 +72,7 @@ export default function LoginPage() {
         </form>
 
         <p className="muted small-text">
-          Нет аккаунта? <Link href="/register">Зарегистрироваться</Link>
+          У вас отсутвует аккаунт? <Link href="/register">Зарегистрироваться</Link>
         </p>
       </div>
     </div>

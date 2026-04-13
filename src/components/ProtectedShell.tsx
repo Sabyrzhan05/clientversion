@@ -32,7 +32,7 @@ export function ProtectedShell({ children }: { children: ReactNode }) {
   }, [router]);
 
   if (!ready) {
-    return <div className="centered">Проверка авторизации...</div>;
+    return <div className="centered">Loading...</div>;
   }
 
   return (

@@ -23,9 +23,9 @@ export default function ProfilePage() {
   return (
     <ProtectedShell>
       <div className="stack">
-        <PageHeader title="Личный кабинет" description="Просмотр данных текущего пользователя и его аватарки." />
+        <PageHeader title="Личный кабинет" description="Просмотр данных текущего пользователя" />
 
-        {loading ? <div className="card">Загрузка профиля...</div> : null}
+        {loading ? <div className="card">Loading...</div> : null}
         {error ? <div className="card">{error}</div> : null}
 
         {user ? (
@@ -35,7 +35,6 @@ export default function ProfilePage() {
               <div className="stack compact-stack">
                 <h2 className="section-title no-margin">{user.login || 'Пользователь'}</h2>
                 <div className="muted">{user.email}</div>
-                <span className="badge">{user.role}</span>
               </div>
             </div>
 
@@ -43,8 +42,6 @@ export default function ProfilePage() {
               <div><strong>ID:</strong> {user.id}</div>
               <div><strong>Логин:</strong> {user.login || '—'}</div>
               <div><strong>Email:</strong> {user.email}</div>
-              <div><strong>Роль:</strong> {user.role}</div>
-              <div><strong>Аватар:</strong> {user.avatarUrl || 'Используется fallback с инициалами'}</div>
             </div>
           </section>
         ) : null}

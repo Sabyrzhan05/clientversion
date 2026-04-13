@@ -69,24 +69,24 @@ export function WaterBodiesExplorer() {
           <>
             <div className="stack compact-stack">
               <div>
-                <div className="muted small-text">Название</div>
+                <div className="muted small-text">name</div>
                 <div className="stat-value">{selectedWaterBody.name}</div>
               </div>
               <div>
-                <div className="muted small-text">Район</div>
+                <div className="muted small-text">district</div>
                 <div>{selectedWaterBody.district || '—'}</div>
               </div>
               <div>
-                <div className="muted small-text">Описание</div>
+                <div className="muted small-text">description</div>
                 <div>{selectedWaterBody.locationDesc || '—'}</div>
               </div>
               <div className="mini-grid">
                 <div>
-                  <div className="muted small-text">Широта</div>
+                  <div className="muted small-text">latitude</div>
                   <div>{selectedWaterBody.latitude ?? '—'}</div>
                 </div>
                 <div>
-                  <div className="muted small-text">Долгота</div>
+                  <div className="muted small-text">longitude</div>
                   <div>{selectedWaterBody.longitude ?? '—'}</div>
                 </div>
               </div>

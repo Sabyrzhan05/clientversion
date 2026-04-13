@@ -92,7 +92,7 @@ export function WaterBodyDashboard({ id }: { id: string }) {
   const latestMeasurement = measurements[measurements.length - 1] || null;
 
   if (loading) {
-    return <div className="card">Загрузка дашборда...</div>;
+    return <div className="card">Loading...</div>;
   }
 
   if (error) {

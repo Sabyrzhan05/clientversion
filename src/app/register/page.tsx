@@ -43,41 +43,39 @@ export default function RegisterPage() {
     <div className="auth-page">
       <div className="auth-card stack">
         <div>
-          <div className="eyebrow">Новый клиент</div>
-          <h1 className="auth-title">Регистрация</h1>
-          <p className="muted">Регистрация отправляет роль CLIENT и не содержит административных сценариев.</p>
+          <h1 className="auth-title">Registration</h1>
         </div>
 
         <form className="stack" onSubmit={handleSubmit}>
           <label className="field">
-            <span>Логин</span>
-            <input value={login} onChange={(e) => setLogin(e.target.value)} placeholder="Введите логин" required />
+            <span>Login</span>
+            <input value={login} onChange={(e) => setLogin(e.target.value)} placeholder="Enter login" required />
           </label>
 
           <label className="field">
             <span>Email</span>
-            <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Введите email" required />
+            <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Enter email" required />
           </label>
 
           <label className="field">
-            <span>Пароль</span>
-            <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} placeholder="Введите пароль" required />
+            <span>Password</span>
+            <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} placeholder="Enter password" required />
           </label>
 
           <label className="field">
-            <span>Повторите пароль</span>
-            <input type="password" value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} placeholder="Повторите пароль" required />
+            <span>Confirm Password</span>
+            <input type="password" value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} placeholder="Confirm password" required />
           </label>
 
           {error ? <div className="error-box">{error}</div> : null}
 
           <button className="btn" type="submit" disabled={loading}>
-            {loading ? 'Создание...' : 'Создать аккаунт'}
+            {loading ? 'Creating...' : 'Create Account'}
           </button>
         </form>
 
         <p className="muted small-text">
-          Уже есть аккаунт? <Link href="/login">Войти</Link>
+          Already have an account? <Link href="/login">Sign in</Link>
         </p>
       </div>
     </div>
